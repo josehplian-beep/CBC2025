@@ -27,6 +27,7 @@ export type Database = {
           updated_at: string | null
           year_range: string | null
         }
+        ComputedFields: never
         Insert: {
           cover_image_url?: string | null
           created_at?: string | null
@@ -65,6 +66,7 @@ export type Database = {
           taken_by: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           class_id: string
           created_at?: string | null
@@ -129,6 +131,7 @@ export type Database = {
           start_time: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           class_id?: string | null
           created_at?: string
@@ -197,6 +200,7 @@ export type Database = {
           student_id: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           checked_in_by?: string | null
           checked_out_by?: string | null
@@ -268,6 +272,7 @@ export type Database = {
           student_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           additional_notes?: string | null
           allergies?: string[] | null
@@ -313,6 +318,7 @@ export type Database = {
           id: string
           teacher_id: string
         }
+        ComputedFields: never
         Insert: {
           class_id: string
           created_at?: string | null
@@ -351,6 +357,7 @@ export type Database = {
           teacher_id: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           class_name: string
           created_at?: string | null
@@ -389,6 +396,7 @@ export type Database = {
           updated_at: string | null
           year_range: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           department: string
@@ -421,6 +429,7 @@ export type Database = {
           is_active: boolean
           unsubscribe_token: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -459,6 +468,7 @@ export type Database = {
           type: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -524,6 +534,7 @@ export type Database = {
           street_address_line2: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           city: string
           county: string
@@ -562,6 +573,7 @@ export type Database = {
           template_type: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -595,6 +607,7 @@ export type Database = {
           updated_at: string
           value: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           field_id: string
@@ -639,6 +652,7 @@ export type Database = {
           name: string
           options: Json | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -674,6 +688,7 @@ export type Database = {
           updated_at: string
           uploaded_by: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -717,6 +732,7 @@ export type Database = {
           member_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           created_at?: string
@@ -753,6 +769,7 @@ export type Database = {
           related_member_id: string
           relationship_type: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -795,6 +812,7 @@ export type Database = {
           member_id: string
           tag_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -832,6 +850,7 @@ export type Database = {
           id: string
           name: string
         }
+        ComputedFields: never
         Insert: {
           color?: string
           created_at?: string
@@ -869,6 +888,7 @@ export type Database = {
           updated_at: string | null
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           baptized?: boolean | null
@@ -930,6 +950,7 @@ export type Database = {
           subject: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           body: string
           created_at?: string
@@ -963,6 +984,7 @@ export type Database = {
           section_key: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           created_at?: string
@@ -995,6 +1017,7 @@ export type Database = {
           id: string
           image_url: string
         }
+        ComputedFields: never
         Insert: {
           album_id: string
           caption?: string | null
@@ -1031,6 +1054,7 @@ export type Database = {
           id: string
           post_id: string
         }
+        ComputedFields: never
         Insert: {
           author_name: string
           content: string
@@ -1062,6 +1086,7 @@ export type Database = {
           post_id: string
           visitor_token: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -1096,6 +1121,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           author_id?: string | null
           author_name: string
@@ -1134,6 +1160,7 @@ export type Database = {
           updated_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           bio?: string | null
           created_at?: string | null
@@ -1181,6 +1208,7 @@ export type Database = {
           spouse_name: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           biography_content: string
           children_count?: number | null
@@ -1227,6 +1255,7 @@ export type Database = {
           student_id: string
           year: string
         }
+        ComputedFields: never
         Insert: {
           class_id: string
           created_at?: string | null
@@ -1271,6 +1300,7 @@ export type Database = {
           photo_url: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           date_of_birth: string
@@ -1317,6 +1347,7 @@ export type Database = {
           photo_url: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           bio?: string | null
           created_at?: string | null
@@ -1364,6 +1395,7 @@ export type Database = {
           title: string
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           author_name: string
           author_role?: string | null
@@ -1401,6 +1433,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string
@@ -1434,6 +1467,7 @@ export type Database = {
           spouse_name: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           biography_content?: string | null
           children_count?: number | null
@@ -1488,7 +1522,7 @@ export type Database = {
       }
       get_album_photo_count: { Args: { album_uuid: string }; Returns: number }
       get_public_staff_biographies: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           biography_content: string
           children_count: number
@@ -1508,7 +1542,7 @@ export type Database = {
         }[]
       }
       get_public_teachers: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           bio: string
           created_at: string
